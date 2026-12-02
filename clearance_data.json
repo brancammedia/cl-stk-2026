@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T02:56:21.437929+00:00",
-  "updated_at_pacific": "December 01, 2026",
+  "updated_at": "2026-12-02T11:06:26.365618+00:00",
+  "updated_at_pacific": "December 02, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -941,13 +941,13 @@
           "wattage": "25W-30W-40W",
           "category": "Panel - Backlit Fixture",
           "subcategory": "BLP4",
-          "ontario": 58,
+          "ontario": 54,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 58,
-          "notes": "58",
+          "total": 54,
+          "notes": "54",
           "spec_url": "https://portorlighting.com/media/tariff/pt-blp4-22-3cp-em.pdf"
         },
         {
@@ -1196,13 +1196,13 @@
           "wattage": "N/A",
           "category": "Panel - Backlit Fixture",
           "subcategory": "Surface Mount",
-          "ontario": 11,
+          "ontario": 10,
           "louisville": 0,
           "phoenix": 10,
           "dallas": 15,
           "chicago": 60,
-          "total": 96,
-          "notes": "181",
+          "total": 95,
+          "notes": "180",
           "spec_url": ""
         },
         {
@@ -1466,13 +1466,13 @@
           "wattage": "24",
           "category": "Limited Stock - Downlight",
           "subcategory": "Surface Mount Downlight (Round)",
-          "ontario": 381,
+          "ontario": 375,
           "louisville": 99,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 480,
-          "notes": "579",
+          "total": 474,
+          "notes": "573",
           "spec_url": ""
         },
         {
@@ -1511,13 +1511,13 @@
           "wattage": "18",
           "category": "Limited Stock - Downlight",
           "subcategory": "Surface Mount Downlight (Square)",
-          "ontario": 249,
+          "ontario": 248,
           "louisville": 40,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 289,
-          "notes": "329",
+          "total": 288,
+          "notes": "328",
           "spec_url": "https://portorlighting.com/media/tariff/pt-dlsm-s-9i-18w-3cct.pdf"
         },
         {
@@ -2051,13 +2051,13 @@
           "wattage": "210W",
           "category": "Linear High Bay",
           "subcategory": "LHB",
-          "ontario": 130,
+          "ontario": 107,
           "louisville": 43,
           "phoenix": 28,
           "dallas": 0,
           "chicago": 4,
-          "total": 205,
-          "notes": "280",
+          "total": 182,
+          "notes": "257",
           "spec_url": ""
         },
         {
