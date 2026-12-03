@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T11:06:26.365618+00:00",
-  "updated_at_pacific": "December 02, 2026",
+  "updated_at": "2026-12-03T15:13:46.557970+00:00",
+  "updated_at_pacific": "December 03, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -90,9 +90,9 @@
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
-          "chicago": 4,
-          "total": 4,
-          "notes": "8",
+          "chicago": 0,
+          "total": 0,
+          "notes": "0",
           "spec_url": "https://portorlighting.com/media/tariff/pt-al2n-150-3p-50k-w.pdf"
         },
         {
@@ -2126,13 +2126,13 @@
           "wattage": "",
           "category": "Canopy",
           "subcategory": "",
-          "ontario": 166,
+          "ontario": 143,
           "louisville": 20,
           "phoenix": 30,
           "dallas": 20,
           "chicago": 0,
-          "total": 236,
-          "notes": "306",
+          "total": 213,
+          "notes": "283",
           "spec_url": ""
         },
         {
