@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T15:13:46.557970+00:00",
-  "updated_at_pacific": "December 03, 2026",
+  "updated_at": "2026-12-04T21:05:31.540427+00:00",
+  "updated_at_pacific": "December 04, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -1226,13 +1226,13 @@
           "wattage": "18",
           "category": "Limited Stock - Downlight",
           "subcategory": "Surface Mount Downlight (Round)",
-          "ontario": 241,
+          "ontario": 240,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 241,
-          "notes": "241",
+          "total": 240,
+          "notes": "240",
           "spec_url": "https://portorlighting.com/media/tariff/pt-dlsm-r-9i-18w-3cct.pdf"
         },
         {
@@ -2066,13 +2066,13 @@
           "wattage": "15",
           "category": "Round High Bay",
           "subcategory": "RHBE",
-          "ontario": 1,
+          "ontario": 0,
           "louisville": 7,
           "phoenix": 0,
           "dallas": 81,
           "chicago": 3,
-          "total": 92,
-          "notes": "183",
+          "total": 91,
+          "notes": "182",
           "spec_url": "https://portorlighting.com/media/tariff/pt-flm1-15w-3k-ub.pdf"
         },
         {
@@ -2291,13 +2291,13 @@
           "wattage": "60",
           "category": "Tubes",
           "subcategory": "Integrated Tube",
-          "ontario": 1955,
+          "ontario": 1915,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 1955,
-          "notes": "1,955",
+          "total": 1915,
+          "notes": "1,915",
           "spec_url": ""
         },
         {
