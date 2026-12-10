@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T23:42:25.636000+00:00",
-  "updated_at_pacific": "December 08, 2026",
+  "updated_at": "2026-12-10T03:28:45.682139+00:00",
+  "updated_at_pacific": "December 10, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -551,13 +551,13 @@
           "wattage": "100",
           "category": "CLVS Vapor-Seal",
           "subcategory": "CLVS-MO",
-          "ontario": 154,
+          "ontario": 144,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 154,
-          "notes": "154",
+          "total": 144,
+          "notes": "144",
           "spec_url": ""
         },
         {
@@ -1166,13 +1166,13 @@
           "wattage": "N/A",
           "category": "Panel - Backlit Fixture",
           "subcategory": "Surface Mount",
-          "ontario": 227,
+          "ontario": 226,
           "louisville": 81,
           "phoenix": 42,
           "dallas": 0,
           "chicago": 61,
-          "total": 411,
-          "notes": "595",
+          "total": 410,
+          "notes": "594",
           "spec_url": ""
         },
         {
@@ -2051,13 +2051,13 @@
           "wattage": "210W",
           "category": "Linear High Bay",
           "subcategory": "LHB",
-          "ontario": 107,
+          "ontario": 95,
           "louisville": 43,
           "phoenix": 28,
           "dallas": 0,
           "chicago": 4,
-          "total": 182,
-          "notes": "257",
+          "total": 170,
+          "notes": "245",
           "spec_url": ""
         },
         {
