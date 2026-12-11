@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T03:28:45.682139+00:00",
-  "updated_at_pacific": "December 10, 2026",
+  "updated_at": "2026-12-11T06:03:17.008548+00:00",
+  "updated_at_pacific": "December 11, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -2051,13 +2051,13 @@
           "wattage": "210W",
           "category": "Linear High Bay",
           "subcategory": "LHB",
-          "ontario": 95,
+          "ontario": 92,
           "louisville": 43,
           "phoenix": 28,
           "dallas": 0,
           "chicago": 4,
-          "total": 170,
-          "notes": "245",
+          "total": 167,
+          "notes": "242",
           "spec_url": ""
         },
         {
@@ -2126,13 +2126,13 @@
           "wattage": "",
           "category": "Canopy",
           "subcategory": "",
-          "ontario": 143,
+          "ontario": 142,
           "louisville": 20,
           "phoenix": 30,
           "dallas": 20,
           "chicago": 0,
-          "total": 213,
-          "notes": "283",
+          "total": 212,
+          "notes": "282",
           "spec_url": ""
         },
         {
@@ -2366,13 +2366,13 @@
           "wattage": "N/A",
           "category": "Poles and Arms",
           "subcategory": "Poles and Arms",
-          "ontario": 117,
+          "ontario": 112,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 117,
-          "notes": "117",
+          "total": 112,
+          "notes": "112",
           "spec_url": ""
         },
         {
