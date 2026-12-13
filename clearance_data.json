@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T06:00:49.297451+00:00",
-  "updated_at_pacific": "December 12, 2026",
+  "updated_at": "2026-12-13T04:48:11.050295+00:00",
+  "updated_at_pacific": "December 13, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -1451,13 +1451,13 @@
           "wattage": "18",
           "category": "Limited Stock - Downlight",
           "subcategory": "Surface Mount Downlight (Round)",
-          "ontario": 6,
+          "ontario": 0,
           "louisville": 4,
           "phoenix": 0,
           "dallas": 5,
           "chicago": 0,
-          "total": 15,
-          "notes": "24",
+          "total": 9,
+          "notes": "18",
           "spec_url": ""
         },
         {
