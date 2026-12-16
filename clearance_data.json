@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T10:14:46.596919+00:00",
-  "updated_at_pacific": "December 15, 2026",
+  "updated_at": "2026-12-16T06:03:41.019078+00:00",
+  "updated_at_pacific": "December 16, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -1631,13 +1631,13 @@
           "wattage": "18",
           "category": "Limited Stock - Downlight",
           "subcategory": "Disk Light Gen 2",
-          "ontario": 139,
+          "ontario": 138,
           "louisville": 54,
           "phoenix": 0,
           "dallas": 22,
           "chicago": 0,
-          "total": 215,
-          "notes": "291",
+          "total": 214,
+          "notes": "290",
           "spec_url": ""
         },
         {
@@ -1856,13 +1856,13 @@
           "wattage": "9",
           "category": "Limited Stock - Downlight",
           "subcategory": "Slim Downlight Round",
-          "ontario": 1306,
+          "ontario": 1254,
           "louisville": 163,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 1469,
-          "notes": "1,632",
+          "total": 1417,
+          "notes": "1,580",
           "spec_url": ""
         },
         {
@@ -2006,13 +2006,13 @@
           "wattage": "N/A",
           "category": "Limited Stock - Flood Lights",
           "subcategory": "Accessories",
-          "ontario": 658,
+          "ontario": 653,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 658,
-          "notes": "658",
+          "total": 653,
+          "notes": "653",
           "spec_url": ""
         },
         {
