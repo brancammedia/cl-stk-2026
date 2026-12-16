@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:03:41.019078+00:00",
+  "updated_at": "2026-12-16T21:19:33.736079+00:00",
   "updated_at_pacific": "December 16, 2026",
   "tabs": {
     "clearance": {
@@ -1706,13 +1706,13 @@
           "wattage": "10",
           "category": "Limited Stock - Downlight",
           "subcategory": "Surface Mount Downlight",
-          "ontario": 11,
+          "ontario": 10,
           "louisville": 57,
           "phoenix": 0,
           "dallas": 9,
           "chicago": 0,
-          "total": 77,
-          "notes": "143",
+          "total": 76,
+          "notes": "142",
           "spec_url": ""
         },
         {
@@ -2051,13 +2051,13 @@
           "wattage": "210W",
           "category": "Linear High Bay",
           "subcategory": "LHB",
-          "ontario": 92,
+          "ontario": 82,
           "louisville": 43,
           "phoenix": 28,
           "dallas": 0,
           "chicago": 4,
-          "total": 167,
-          "notes": "242",
+          "total": 157,
+          "notes": "232",
           "spec_url": ""
         },
         {
