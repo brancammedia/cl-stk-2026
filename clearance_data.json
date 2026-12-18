@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:59:49.010762+00:00",
-  "updated_at_pacific": "December 17, 2026",
+  "updated_at": "2026-12-18T17:48:11.811191+00:00",
+  "updated_at_pacific": "December 18, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -821,13 +821,13 @@
           "wattage": "",
           "category": "Troffer W/ EM",
           "subcategory": "Troffer",
-          "ontario": 90,
+          "ontario": 70,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 90,
-          "notes": "90",
+          "total": 70,
+          "notes": "70",
           "spec_url": ""
         },
         {
