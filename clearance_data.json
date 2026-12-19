@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:48:11.811191+00:00",
-  "updated_at_pacific": "December 18, 2026",
+  "updated_at": "2026-12-19T17:14:05.541395+00:00",
+  "updated_at_pacific": "December 19, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -821,13 +821,13 @@
           "wattage": "",
           "category": "Troffer W/ EM",
           "subcategory": "Troffer",
-          "ontario": 70,
+          "ontario": 20,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 70,
-          "notes": "70",
+          "total": 20,
+          "notes": "20",
           "spec_url": ""
         },
         {
@@ -2142,12 +2142,12 @@
           "category": "Canopy",
           "subcategory": "",
           "ontario": 0,
-          "louisville": 20,
+          "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 20,
-          "notes": "40",
+          "total": 0,
+          "notes": "0",
           "spec_url": ""
         },
         {
