@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T19:33:14.279715+00:00",
-  "updated_at_pacific": "December 22, 2026",
+  "updated_at": "2026-12-23T19:14:30.051536+00:00",
+  "updated_at_pacific": "December 23, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -566,13 +566,13 @@
           "wattage": "200",
           "category": "CLVS Vapor-Seal",
           "subcategory": "CLVS-WD",
-          "ontario": 78,
+          "ontario": 74,
           "louisville": 17,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 9,
-          "total": 104,
-          "notes": "130",
+          "total": 100,
+          "notes": "126",
           "spec_url": ""
         },
         {
@@ -821,13 +821,13 @@
           "wattage": "",
           "category": "Troffer W/ EM",
           "subcategory": "Troffer",
-          "ontario": 20,
+          "ontario": 19,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 20,
-          "notes": "20",
+          "total": 19,
+          "notes": "19",
           "spec_url": ""
         },
         {
@@ -1844,10 +1844,10 @@
           "ontario": 0,
           "louisville": 43,
           "phoenix": 13,
-          "dallas": 23,
+          "dallas": 15,
           "chicago": 0,
-          "total": 79,
-          "notes": "158",
+          "total": 71,
+          "notes": "142",
           "spec_url": ""
         },
         {
