@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T22:52:30.340547+00:00",
-  "updated_at_pacific": "December 28, 2026",
+  "updated_at": "2026-12-29T20:17:43.398132+00:00",
+  "updated_at_pacific": "December 29, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -551,13 +551,13 @@
           "wattage": "100",
           "category": "CLVS Vapor-Seal",
           "subcategory": "CLVS-MO",
-          "ontario": 144,
+          "ontario": 142,
           "louisville": 0,
           "phoenix": 0,
           "dallas": 0,
           "chicago": 0,
-          "total": 144,
-          "notes": "144",
+          "total": 142,
+          "notes": "142",
           "spec_url": ""
         },
         {
