@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T20:17:43.398132+00:00",
-  "updated_at_pacific": "December 29, 2026",
+  "updated_at": "2026-12-30T23:34:05.011491+00:00",
+  "updated_at_pacific": "December 30, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -836,13 +836,13 @@
           "wattage": "",
           "category": "Troffer W/ EM",
           "subcategory": "Troffer W/ EM",
-          "ontario": 314,
+          "ontario": 313,
           "louisville": 0,
           "phoenix": 1,
           "dallas": 0,
           "chicago": 12,
-          "total": 327,
-          "notes": "340",
+          "total": 326,
+          "notes": "339",
           "spec_url": ""
         },
         {
@@ -2172,12 +2172,12 @@
           "category": "Wall Pack Mini",
           "subcategory": "Wall Pack Mini",
           "ontario": 3,
-          "louisville": 109,
+          "louisville": 104,
           "phoenix": 0,
           "dallas": 14,
           "chicago": 0,
-          "total": 126,
-          "notes": "249",
+          "total": 121,
+          "notes": "239",
           "spec_url": "https://portorlighting.com/media/tariff/pt-wpm2-30w-3cct.pdf"
         },
         {
