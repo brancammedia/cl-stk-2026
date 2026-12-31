@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T23:34:05.011491+00:00",
-  "updated_at_pacific": "December 30, 2026",
+  "updated_at": "2026-12-31T20:04:12.335374+00:00",
+  "updated_at_pacific": "December 31, 2026",
   "tabs": {
     "clearance": {
       "name": "Clearance Stock",
@@ -2126,13 +2126,13 @@
           "wattage": "",
           "category": "Canopy",
           "subcategory": "",
-          "ontario": 142,
+          "ontario": 132,
           "louisville": 20,
           "phoenix": 30,
           "dallas": 20,
           "chicago": 0,
-          "total": 212,
-          "notes": "282",
+          "total": 202,
+          "notes": "272",
           "spec_url": ""
         },
         {
